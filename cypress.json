@@ -1,3 +1,4 @@
 {
-    "baseUrl": "https://saucedemo.com"
+    "baseUrl": "https://saucedemo.com",
+    "testFiles": "**/*.feature"
 }
